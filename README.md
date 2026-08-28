@@ -221,8 +221,6 @@ This project is private and proprietary.
 
 <div align="center">
 
-**Built with ❤️ for smarter financial decisions**
-
-*Track B — Financial Advisor & Expense Manager*
+Built for educational and demonstration purposes by [Suraj](https://github.com/Surajdevamane).
 
 </div>
